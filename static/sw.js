@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const version = "NSV145::CacheFirstSafe";
+  const version = "NSV146::CacheFirstSafe";
   const offlineUrl = "/offline.html";
   const offlineImage = "/offline.png"; // <-- add this to your precache
 
